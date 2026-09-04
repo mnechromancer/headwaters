@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Crisis Dashboard — Headwaters</title>
+  <meta name="description" content="Reservoir elevations, drought stage, and Xcel rate-case status in one place, updated periodically with sourced figures." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-title" href="/">Head<span>waters</span></a>
+      <nav class="site-nav">
+        <a href="explainers.html">Explainers</a>
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+        <a href="organizer-library.html">Organizer Library</a>
+        <a href="campaigns.html">Campaigns</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <p class="eyebrow">Live crisis dashboard</p>
+    <h1>The numbers, in one place</h1>
+    <p class="data-freshness">Data as of September 1, 2026 — this page is rebuilt periodically, not live-fetched. See "Sources &amp; refresh" at the bottom for where each figure comes from and how to check for something newer.</p>
+
+    <h2>Colorado River</h2>
+    <p>Colorado carries no mandatory cuts under the August 2026 Record of Decision — but the
+    reservoirs both states draw from are at record lows regardless. Headwater leverage protects
+    Colorado's allocation on paper; it does not refill the reservoir.</p>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Lake Mead elevation</div>
+        <div class="stat-value">1,038.87 ft</div>
+        <div class="stat-note">~26% full — the lowest since the reservoir first filled in 1941. Hit Aug 29, 2026.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Lake Powell elevation</div>
+        <div class="stat-value">3,517.87 ft</div>
+        <div class="stat-note">~28 ft above the 3,490 ft minimum power pool (Aug 31, 2026) — down from a ~55 ft margin a year earlier.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Combined system storage</div>
+        <div class="stat-value">~23%</div>
+        <div class="stat-note">Roughly 12.25 of 53.28 MAF of total possible storage.</div>
+      </div>
+    </div>
+    <p><strong>Why this matters:</strong> Lake Powell's minimum power pool is the elevation below
+    which Glen Canyon Dam can no longer generate hydropower — and the structural research behind
+    this project (Navajo Sandstone foundation, River Outlet Works cavitation, the 1983 near-failure)
+    gets more load-bearing, not less, as that margin compresses.</p>
+
+    <h2>Denver Water</h2>
+    <p>Independent of the compact fight — Denver's system runs on in-state snowpack and
+    transmountain diversion, not the interstate allocation.</p>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Drought stage</div>
+        <div class="stat-value">Stage 1</div>
+        <div class="stat-note">Declared March 25, 2026 — first Stage 1 in 13 years. Lawn watering ends entirely Oct 1, 2026.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Collection-system streamflow</div>
+        <div class="stat-value">22% of normal</div>
+        <div class="stat-note">April–July 2026 — the lowest since recordkeeping began 110 years ago.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Reservoir storage</div>
+        <div class="stat-value">72–73%</div>
+        <div class="stat-note">Late August 2026, vs. a 94% historic median for this date.</div>
+      </div>
+    </div>
+    <p><strong>Why this matters:</strong> a "Stage 1" label reads as mild next to Stage 2/3/4, but
+    the underlying streamflow number — 22% of normal — is the worst on record. 20+ Front Range
+    cities are under mandatory restrictions; some (Eagle River communities) are already at
+    indoor-only watering.</p>
+
+    <h2>Xcel rate cases</h2>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Electric (25AL-0494E)</div>
+        <div class="stat-value">4.4% ↑</div>
+        <div class="stat-note">$157M, down from Xcel's $356M ask. Effective Aug 29, 2026, pending written decision.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Gas (25AL-0538G)</div>
+        <div class="stat-value">Decision pending</div>
+        <div class="stat-note">Settlement asks 8.6% ($122.7M) — above both Staff's and the Utility Consumer Advocate's independent recommendations. Decision expected Q4 2026.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Electric rate growth</div>
+        <div class="stat-value">+22.2%</div>
+        <div class="stat-note">Since September 2023, per PUC staff's own figure — over 3x the inflation rate.</div>
+      </div>
+    </div>
+    <p><strong>Why this matters:</strong> the PUC cutting Xcel's electric ask by more than half
+    is not evidence the system protects ratepayers — the initial ask was disciplined downward
+    from egregious to merely bad. The gas case is still open for public comment; see
+    <a href="campaigns.html#xcel-gas">Campaigns</a>.</p>
+
+    <h2>Sources &amp; refresh</h2>
+    <p>This dashboard does not fetch live data — it's a static page, rebuilt by hand on a rolling
+    basis, per the "no backend for first launch" decision. For anything more current than the date
+    above, go direct to the source rather than trusting this page:</p>
+    <ul class="plain">
+      <li>Lake Powell / Mead elevation — <a href="https://lakepowell.water-data.com" target="_blank" rel="noreferrer">lakepowell.water-data.com</a> or <a href="https://reservoirs.earth" target="_blank" rel="noreferrer">reservoirs.earth</a> (daily)</li>
+      <li>Denver Water reservoir % / drought stage — <a href="https://denverwater.org/tap" target="_blank" rel="noreferrer">denverwater.org/tap</a>, weekly Water Watch Report</li>
+      <li>PUC proceeding status — <a href="https://puc.colorado.gov" target="_blank" rel="noreferrer">puc.colorado.gov</a> e-filings, per-proceeding page</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>Headwaters — an independent organizing project.</span>
+      <span>Situation briefing current as of September 1, 2026.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
