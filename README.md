@@ -8,6 +8,11 @@ Renamed from "Watershed"; the earlier Substack-monetization track is canceled. C
 **organizing-formations-first**: this site exists to arm people already organizing, not to build
 an audience first and organize second.
 
+Sibling site: [`co-headwaters`](https://github.com/mnechromancer/co-headwaters)
+(mnechromancer.github.io/co-headwaters), an animated intro and a dated, sourced record of events
+on the three axes. Every page here links to it as "The Record"; its dashboard links back to the
+explainers, campaigns and organizer library.
+
 ## Site structure
 
 Plain static HTML/CSS, no build step, no framework — matches the "no backend for first launch"
@@ -46,8 +51,8 @@ ships by accident:
   Boulder energy-democracy contacts are all placeholder TODOs in `organizer-library.html` — no
   names or emails were fabricated; they need to be filled in from a real source before this page
   is useful for routing.
-- **Data freshness.** `dashboard.html` is a static snapshot as of September 1, 2026, not a live
-  feed — it needs a periodic manual or scripted rebuild against the sources listed at the bottom
+- **Data freshness.** `dashboard.html` is a static snapshot as of December 18, 2026 (was
+  September 1), not a live feed — it needs a periodic manual or scripted rebuild against the sources listed at the bottom
   of that page.
 
 ## Deploy
