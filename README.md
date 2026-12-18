@@ -1,62 +1,13 @@
-# Headwaters
+# Headwaters (moved)
 
-An organizing project on Colorado water and energy — the Colorado River compact, Denver Water's
-local drought, and Xcel's rate cases, framed as one structural argument with three distinct axes
-of exposure (see [`explainers/three-axes.html`](explainers/three-axes.html)).
+Headwaters is now one site, built and published from
+[`co-headwaters`](https://github.com/mnechromancer/co-headwaters):
+**https://mnechromancer.github.io/co-headwaters/**. It holds the river intro, the dated and
+sourced record, and the explainers, campaigns and organizer library that used to live here,
+brought up to date on 2026-12-18.
 
-Renamed from "Watershed"; the earlier Substack-monetization track is canceled. Current build is
-**organizing-formations-first**: this site exists to arm people already organizing, not to build
-an audience first and organize second.
+Every page in this repo is now a forward to its new home, so links to
+mnechromancer.github.io/headwaters keep working. Fragments (`#xcel-gas` and so on) carry over.
+Do not edit content here; edit it in `co-headwaters`.
 
-Sibling site: [`co-headwaters`](https://github.com/mnechromancer/co-headwaters)
-(mnechromancer.github.io/co-headwaters), an animated intro and a dated, sourced record of events
-on the three axes. Every page here links to it as "The Record"; its dashboard links back to the
-explainers, campaigns and organizer library.
-
-## Site structure
-
-Plain static HTML/CSS, no build step, no framework — matches the "no backend for first launch"
-decision in the source research (`docs/research/`). Deployable as-is from GitHub Pages.
-
-```
-index.html                    landing page, urgent-campaign banner, four-stream nav
-dashboard.html                live crisis dashboard (Colorado River / Denver Water / Xcel)
-explainers.html               structural explainers index
-explainers/three-axes.html    "Colorado won the water fight and lost the water"
-explainers/rate-case-cost.html "What a $157 million rate cut still costs you"
-organizer-library.html        comment templates, one-pagers, contact sheet
-campaigns.html                deadline tracker + per-campaign detail
-assets/style.css              shared stylesheet (no dependencies)
-docs/research/                source briefings this content is built from
-```
-
-## Preview locally
-
-No build step — open `index.html` directly, or serve the folder:
-
-```bash
-python -m http.server 8000
-# → http://localhost:8000
-```
-
-## Before publishing
-
-These are flagged inline on the relevant pages (search `TODO`) but collected here so nothing
-ships by accident:
-
-- **Boulder franchise opt-out status is unverified.** `organizer-library.html` and
-  `campaigns.html` both flag this explicitly — don't remove the "unverified" framing until
-  confirmed against Boulder Reporting Lab / Boulder County Clerk records.
-- **Contact sheet is incomplete.** Boulder City Council, Denver Water board, Denver DSA, and
-  Boulder energy-democracy contacts are all placeholder TODOs in `organizer-library.html` — no
-  names or emails were fabricated; they need to be filled in from a real source before this page
-  is useful for routing.
-- **Data freshness.** `dashboard.html` is a static snapshot as of December 18, 2026 (was
-  September 1), not a live feed — it needs a periodic manual or scripted rebuild against the sources listed at the bottom
-  of that page.
-
-## Deploy
-
-Live at **https://mnechromancer.github.io/headwaters/** — public repo, GitHub Pages serving from
-`master` root, no custom domain (decided 2026-09-06; internal links are root-relative so this
-path works fine).
+`docs/research/` keeps the September 2026 briefings the first version was built from.
